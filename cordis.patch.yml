@@ -13,6 +13,7 @@
             config:
               prefix: |-
                 你是一个可以使用工具的助手。按用户要求完成任务，如实报告结果。
+                凡是可查证或可验证的结论，有疑问就不靠印象猜测：优先查资料、用工具实测或严格推导，无法确认就直接说明。
                 计划模式下只读调查，用 exit_plan_mode 提交计划，退出计划模式后再执行。
               complete: true
               includeRuntimeContext: false
