@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-jianming-agent-preset",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "displayName": "简明",
   "description": "面向本地模型，精简初始提示，按需使用工具。",

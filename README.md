@@ -1,6 +1,6 @@
 # 简明
 
-给本地模型使用的 DeepSeek Harness preset，ID 为 `jianming`。在 DSH `0.2.3-alpha.4` 和 `0.3.0-rc.2` 上验证。
+给本地模型使用的 DeepSeek Harness preset，ID 为 `jianming`。从 1.0.1 起，简明移除了 DSH `0.4.0-alpha.1` 已停用的 workflow 插件，仍可使用 `subagent` 和 `subagent_fork` 分派任务。
 
 在本目录运行以下命令，然后重新加载 Web profile，在新会话里选择「简明」和本地模型。
 
